@@ -39,7 +39,7 @@ httpx==0.28.1
 # Feishu / Lark gateway — only needed when FEISHU_GATEWAY_ENABLED=true.
 # Keep comments on their own line: pyproject.toml reads this file verbatim as
 # its dependency list, and a trailing "# ..." makes the line invalid PEP 508.
-lark-oapi>=1.4.0
+lark-oapi>=1.7.2
 # Decrypts Feishu webhook payloads when an Encrypt Key is set in the console.
 # The gateway falls back to pycryptodome (a hard dependency of lark-oapi), but
 # relying on a transitive dep for this would break if lark-oapi ever drops it.
